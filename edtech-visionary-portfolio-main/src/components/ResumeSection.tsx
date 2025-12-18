@@ -11,12 +11,17 @@ const ResumeSection = () => {
               <div className="w-24 h-24 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
                 <FileText className="w-12 h-12 text-primary" />
               </div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-4">Resume</h2>
+
+              <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                Resume
+              </h2>
+
               <p className="text-xl text-muted-foreground mb-2">
-                5+ years of experience in EdTech, mentoring, and software development
+                Software Developer & Technical Mentor
               </p>
+
               <p className="text-lg text-muted-foreground">
-                Specializing in student growth, automation, and innovative teaching methodologies
+                MERN Stack • Real-World Projects • Student Mentorship
               </p>
             </div>
 
@@ -25,14 +30,14 @@ const ResumeSection = () => {
               className="text-lg px-8 py-6 shadow-lg hover:shadow-xl transition-all group"
               asChild
             >
-              <a href="#" download>
+              <a href="https://drive.google.com/file/d/1f9HzSd0o58AZFLbs-QG-4FYZ5GvondYx/view?usp=sharing" download>
                 <Download className="w-5 h-5 mr-2 group-hover:animate-bounce" />
                 Download Resume
               </a>
             </Button>
 
             <p className="mt-6 text-sm text-muted-foreground">
-              PDF format • Last updated January 2025
+              PDF format • Updated May 2025
             </p>
           </div>
         </div>

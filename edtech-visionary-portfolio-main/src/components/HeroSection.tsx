@@ -1,7 +1,6 @@
 import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bg.jpg";
-import profileImg from "@/assets/profile.jpg";
 
 const HeroSection = () => {
   const scrollToSection = (id: string) => {
@@ -27,7 +26,7 @@ const HeroSection = () => {
         <div className="max-w-5xl mx-auto text-center">
           <div className="mb-8 animate-fade-in">
             <img
-              src={profileImg}
+              src="https://res.cloudinary.com/dpqt8338m/image/upload/v1765789127/Screenshot_2025-12-15_142405_tuthzs.png"
               alt="Vijay Bhaskar"
               className="w-40 h-40 rounded-full mx-auto object-cover border-4 border-primary shadow-lg animate-float"
             />
@@ -42,7 +41,7 @@ const HeroSection = () => {
           </p>
           
           <p className="text-xl md:text-2xl mb-12 text-muted-foreground animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
-            EdTech Mentor | Software Developer | Student Growth Advocate
+            EdTech Mentor | Software Developer 
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: "0.6s" }}>

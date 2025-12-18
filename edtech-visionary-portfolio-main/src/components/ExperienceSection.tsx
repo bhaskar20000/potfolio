@@ -1,29 +1,31 @@
-import { Briefcase, Zap } from "lucide-react";
+import { Briefcase, Code } from "lucide-react";
 
 const ExperienceSection = () => {
   const experiences = [
     {
-      title: "EdTech Mentor",
+      title: "Software Developer & Technical Mentor",
       company: "NxtWave Institute of Advanced Technologies",
-      period: "2020 - Present",
+      period: "May 2025 – Present",
       icon: Briefcase,
       responsibilities: [
-        "Mentoring 100+ students in software development and programming fundamentals",
-        "Focusing on student mental health and motivation through personalized support",
-        "Building automation tools to streamline reporting and analytics",
-        "Designing curriculum materials that simplify complex technical concepts",
+        "Developing full-stack web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js)",
+        "Mentoring aspiring software developers in JavaScript, React, Node.js, and backend fundamentals",
+        "Guiding students through real-world projects, debugging sessions, and best coding practices",
+        "Explaining complex software concepts in a simple and practical manner",
+        "Collaborating with internal teams to improve learning platforms and technical content",
       ],
     },
     {
-      title: "Automation Engineer",
-      company: "Side Projects & Freelance",
-      period: "2021 - Present",
-      icon: Zap,
+      title: "Full-Stack Developer (Projects)",
+      company: "Academic & Internal Projects",
+      period: "2025 – Present",
+      icon: Code,
       responsibilities: [
-        "Designed n8n workflows to automate repetitive educational processes",
-        "Integrated Google Sheets and Gmail APIs for automated report delivery",
-        "Reduced manual work by 60% through intelligent automation solutions",
-        "Created custom dashboards for real-time data visualization",
+        "Built responsive and dynamic web applications using React.js and modern CSS",
+        "Implemented REST APIs using Node.js and Express.js",
+        "Worked with MongoDB for database design and data management",
+        "Followed clean code principles and version control using Git",
+        "Focused on real-world problem solving through hands-on development",
       ],
     },
   ];

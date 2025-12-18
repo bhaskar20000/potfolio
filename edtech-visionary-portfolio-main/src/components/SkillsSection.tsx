@@ -6,32 +6,32 @@ const SkillsSection = () => {
       title: "Technical Skills",
       icon: Code2,
       skills: [
-        { name: "React.js", level: 90 },
-        { name: "Node.js", level: 85 },
-        { name: "JavaScript", level: 95 },
-        { name: "MongoDB", level: 80 },
-        { name: "Google Apps Script", level: 88 },
-        { name: "n8n Automation", level: 85 },
+        { name: "JavaScript (ES6+)", level: 80 },
+        { name: "React.js", level: 78 },
+        { name: "Node.js", level: 75 },
+        { name: "Express.js", level: 74 },
+        { name: "MongoDB", level: 72 },
+        { name: "REST APIs", level: 76 },
       ],
     },
     {
-      title: "Teaching & Leadership",
+      title: "Mentoring & Teaching",
       icon: Users,
       skills: [
-        { name: "Mentorship", level: 95 },
-        { name: "Communication", level: 92 },
-        { name: "Curriculum Design", level: 88 },
-        { name: "Problem Simplification", level: 93 },
+        { name: "Technical Mentorship", level: 85 },
+        { name: "Communication", level: 82 },
+        { name: "Problem Simplification", level: 88 },
+        { name: "Code Reviews & Debugging", level: 80 },
       ],
     },
     {
-      title: "Soft Skills",
+      title: "Professional Skills",
       icon: Brain,
       skills: [
-        { name: "Empathy", level: 95 },
-        { name: "Collaboration", level: 90 },
-        { name: "Student Motivation", level: 93 },
-        { name: "Analytical Thinking", level: 89 },
+        { name: "Analytical Thinking", level: 82 },
+        { name: "Collaboration", level: 80 },
+        { name: "Adaptability", level: 78 },
+        { name: "Learning Mindset", level: 85 },
       ],
     },
   ];
@@ -62,7 +62,9 @@ const SkillsSection = () => {
                   <div key={skillIndex}>
                     <div className="flex justify-between mb-2">
                       <span className="font-medium">{skill.name}</span>
-                      <span className="text-muted-foreground">{skill.level}%</span>
+                      <span className="text-muted-foreground">
+                        {skill.level}%
+                      </span>
                     </div>
                     <div className="h-2 bg-muted rounded-full overflow-hidden">
                       <div

@@ -1,11 +1,10 @@
 import { Code, Heart, Sparkles } from "lucide-react";
-import profileImg from "@/assets/profile.jpg";
 
 const AboutSection = () => {
   const interests = [
-    { icon: Code, label: "Mentoring & Teaching" },
-    { icon: Heart, label: "Student Well-being" },
-    { icon: Sparkles, label: "Automation & Innovation" },
+    { icon: Code, label: "MERN Stack Development" },
+    { icon: Heart, label: "Mentoring & Student Growth" },
+    { icon: Sparkles, label: "Building Real-World Projects" },
   ];
 
   return (
@@ -16,42 +15,41 @@ const AboutSection = () => {
         </h2>
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div className="animate-slide-in-left">
-            <img
-              src={profileImg}
-              alt="Vijay Bhaskar"
-              className="rounded-2xl shadow-2xl w-full max-w-md mx-auto"
-            />
-          </div>
-
+          {/* Left Content */}
           <div className="space-y-6 animate-slide-in-right">
             <p className="text-lg leading-relaxed text-foreground">
-              I'm a software development mentor working in the EdTech sector. My mission is to empower 
-              students by simplifying complex concepts, promoting mental well-being, and driving growth 
-              through technology and compassion.
-            </p>
-            
-            <p className="text-lg leading-relaxed text-foreground">
-              With over 5 years of experience in education technology, I've helped hundreds of students 
-              navigate their learning journeys while building innovative tools that streamline educational 
-              processes and enhance the learning experience.
+              I’m a <strong>Software Developer & Technical Mentor</strong> working in the EdTech space,
+              focused on building full-stack web applications using the MERN stack and guiding
+              aspiring developers through real-world software development practices.
             </p>
 
-            <div className="pt-6">
-              <h3 className="text-2xl font-semibold mb-6">What I Love</h3>
-              <div className="grid gap-4">
-                {interests.map((interest, index) => (
-                  <div
-                    key={index}
-                    className="flex items-center gap-4 p-4 bg-card rounded-lg shadow-md hover:shadow-lg transition-all hover:translate-x-2"
-                  >
-                    <div className="p-3 bg-primary/10 rounded-lg">
-                      <interest.icon className="w-6 h-6 text-primary" />
-                    </div>
-                    <span className="text-lg font-medium">{interest.label}</span>
+            <p className="text-lg leading-relaxed text-foreground">
+              Since starting my professional journey in <strong>May 2025</strong>, I’ve been actively
+              involved in developing scalable applications, implementing authentication systems,
+              and mentoring students in JavaScript, React.js, Node.js, and backend fundamentals.
+            </p>
+
+            <p className="text-lg leading-relaxed text-foreground">
+              I enjoy simplifying complex concepts, promoting clean code practices, and helping
+              learners gain confidence by working on practical, industry-relevant projects.
+            </p>
+          </div>
+
+          {/* Right Content */}
+          <div className="pt-6">
+            <h3 className="text-2xl font-semibold mb-6">What I Enjoy</h3>
+            <div className="grid gap-4">
+              {interests.map((interest, index) => (
+                <div
+                  key={index}
+                  className="flex items-center gap-4 p-4 bg-card rounded-lg shadow-md hover:shadow-lg transition-all hover:translate-x-2"
+                >
+                  <div className="p-3 bg-primary/10 rounded-lg">
+                    <interest.icon className="w-6 h-6 text-primary" />
                   </div>
-                ))}
-              </div>
+                  <span className="text-lg font-medium">{interest.label}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>

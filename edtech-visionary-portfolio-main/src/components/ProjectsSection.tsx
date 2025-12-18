@@ -8,28 +8,54 @@ import automationImg from "@/assets/project-automation.jpg";
 const ProjectsSection = () => {
   const projects = [
     {
-      title: "Demo Scheduler App",
-      description: "A comprehensive React application integrated with Google Apps Script for managing offline demo sessions. Features include automated scheduling, student notifications, and real-time availability tracking.",
-      image: demoImg,
-      tech: ["React.js", "Google Apps Script", "JavaScript", "CSS"],
-      demoLink: "#",
-      githubLink: "https://github.com/vijay-mentor",
-    },
-    {
-      title: "Attendance Tracker",
-      description: "Full-stack web application for tracking mentor attendance and monitoring student learning progress. Includes analytics dashboards, automated reports, and data visualization.",
+      title: "Employee Tracker (MERN)",
+      description:
+        "Admin dashboard to track employee clock-in and clock-out activity with role-based access and real-time data handling.",
       image: attendanceImg,
-      tech: ["React.js", "MongoDB", "Node.js", "Chart.js"],
-      demoLink: "#",
-      githubLink: "https://github.com/vijay-mentor",
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+      demoLink: "https://nxtwave-frontend-eight.vercel.app/login",
+      githubLinks: [
+        {
+          label: "Frontend",
+          url: "https://github.com/bhaskar20000/employee_tracker_frontend",
+        },
+        {
+          label: "Backend",
+          url: "https://github.com/bhaskar20000/employee_tracker_backend",
+        },
+      ],
     },
     {
-      title: "n8n Automation Workflow",
-      description: "Intelligent automation system that checks faculty worklogs and sends daily reports via email. Streamlines administrative tasks and improves team productivity.",
+      title: "Notes App (MERN)",
+      description:
+        "A secure notes application with JWT authentication, theme switching, and protected routes for saved notes.",
+      image: demoImg,
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+      demoLink: "https://notes-frontend-jun.vercel.app/login",
+      githubLinks: [
+        {
+          label: "Frontend",
+          url: "https://github.com/bhaskar20000/notesFrontendJun",
+        },
+        {
+          label: "Backend",
+          url: "https://github.com/bhaskar20000/notesBackJun",
+        },
+      ],
+    },
+    {
+      title: "Routix Delivery Manager",
+      description:
+        "Real-time delivery management platform designed for customers, delivery partners, and administrators.",
       image: automationImg,
-      tech: ["n8n", "Google Sheets", "Gmail API", "JavaScript"],
-      demoLink: "#",
-      githubLink: "https://github.com/vijay-mentor",
+      tech: ["React.js", "Node.js", "Express.js"],
+      demoLink: "https://routix-frontend.vercel.app/",
+      githubLinks: [
+        {
+          label: "Repository",
+          url: "https://github.com/bhaskar20000/QuickDrop_routix",
+        },
+      ],
     },
   ];
 
@@ -53,33 +79,35 @@ const ProjectsSection = () => {
                   alt={project.title}
                   className="w-full h-56 object-cover transition-transform duration-300 group-hover:scale-110"
                 />
+
                 <div className="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
-                  <Button
-                    size="icon"
-                    variant="secondary"
-                    className="rounded-full"
-                    asChild
-                  >
+                  <Button size="icon" variant="secondary" className="rounded-full" asChild>
                     <a href={project.demoLink} target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="w-5 h-5" />
                     </a>
                   </Button>
-                  <Button
-                    size="icon"
-                    variant="secondary"
-                    className="rounded-full"
-                    asChild
-                  >
-                    <a href={project.githubLink} target="_blank" rel="noopener noreferrer">
-                      <Github className="w-5 h-5" />
-                    </a>
-                  </Button>
+
+                  {project.githubLinks.map((git, i) => (
+                    <Button
+                      key={i}
+                      size="icon"
+                      variant="secondary"
+                      className="rounded-full"
+                      asChild
+                    >
+                      <a href={git.url} target="_blank" rel="noopener noreferrer">
+                        <Github className="w-5 h-5" />
+                      </a>
+                    </Button>
+                  ))}
                 </div>
               </div>
 
               <div className="p-6">
                 <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
-                <p className="text-muted-foreground mb-4 line-clamp-3">{project.description}</p>
+                <p className="text-muted-foreground mb-4 line-clamp-3">
+                  {project.description}
+                </p>
 
                 <div className="flex flex-wrap gap-2">
                   {project.tech.map((tech, techIndex) => (
